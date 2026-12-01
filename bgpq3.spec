@@ -2,18 +2,16 @@ Summary:	BGP filtering automation for cisco and juniper routers
 
 
 Name:		bgpq3
-Version:	0.1.31
+Version:	0.1.38
 Release:	1
 License:	GPLv2
 Group:		Text tools
-URL:		https://snar.spb.ru/prog/bgpq3/
-Source:		http://snar.spb.ru/prog/bgpq3/%{name}-%{version}.tgz
+URL:		https://github.com/snar/bgpq3
+Source:		https://github.com/snar/bgpq3/archive/v%{version}/%{name}-%{version}.tar.gz
 
 
 BuildRequires:	autoconf
 BuildRequires:	automake
-BuildRequires:	libtool-base
-BuildRequires:	slibtool
 BuildRequires:	make
 %description
 The bgpq3 ultility used to generate Cisco and 
